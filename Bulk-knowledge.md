@@ -31,6 +31,7 @@ Alternatively, you can use dd but feeding the correct parameters requires some c
 **How to compress a whole directory in Linux or Unix**
 
 You need to use the tar command as follows (syntax of tar command):
+
 tar -zcvf archive-name.tar.gz source-directory-name
 
 
